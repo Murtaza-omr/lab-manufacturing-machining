@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this lab, please cite it as below."
+title: "LAB 37 — Manufacturing & Advanced Machining Engineering Lab"
+abstract: "Interactive bilingual university lab: turning/milling/drilling calculations, Taylor tool life and partial cost, tolerance stack-up with Cp/Cpk, labelled FDM estimate, labelled simplified injection moulding, weld heat input and sheet bending, and strict CSV log-log tool-life regression. Educational simplified models with documented limits; not CNC programming, production speed/tool selection, machine safety or code compliance."
+authors:
+  - name: "Mortada"
+    alias: "Developer Mortada / المطور مرتضى"
+version: "1.0.0"
+date-released: "2026-12-27"
+url: "https://murtaza-omr.github.io/lab-manufacturing-machining/"
+repository-code: "https://github.com/Murtaza-omr/lab-manufacturing-machining"
+license: MIT
+keywords:
+  - manufacturing engineering
+  - machining
+  - Taylor tool life
+  - tolerance stack-up
+  - Cp Cpk
+  - FDM
+  - injection moulding
+  - MURTAZA ENGINEERING & TECHNOLOGY LABS
